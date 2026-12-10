@@ -38,6 +38,12 @@ Profit dropped because 3 costs went up too much:
 
 ### Tools Used
 
+- CSV files for data cleaning 
+- Power Query editor for data transformation
+- Power BI Desktop for dashboards and visualizations [View Here]
+  
+  
+
 
 
 
