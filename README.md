@@ -41,7 +41,10 @@ Profit dropped because 3 costs went up too much:
 - Excel files for data cleaning- [View Dataset](FinSight_Financial_Analytics_Project.xlsx)
 - Power Query editor for data transformation- [View Here](FINSIGHT-%20Dashboard.pbix)
 - Power BI Desktop for dashboards and visualizations- [View Dashboard](FINSIGHT-%20Dashboard.pbix)
-  
+
+### Dashboard Visualization
+![FinSight Dashboard](Dashboard.png)
+
   
 
 
